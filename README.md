@@ -31,6 +31,7 @@ Awesome [Restic](https://restic.net) related projects.
 * 🟡 [Rest Stop](https://github.com/srivatsshankar/rest-stop) - Simple restic backups
 * 🟢 [Keelhaven](https://github.com/shenxianpeng/keelhaven) - A macOS menu bar app for scheduled restic backups to a local drive, S3-compatible bucket, or SFTP/NAS. Free and open source
 * 🟢 [restoric](https://github.com/borje/restoric) - A read-only, Time Machine-style terminal UI for browsing and restoring restic backups
+* 🟢 [Ouroboros](https://github.com/WildPino/Ouroboros) - Windows backup app with a GUI and a scheduler that keeps as many snapshots as the backup drive can hold, forgetting the oldest first
 
 ## Mobile
 
@@ -70,7 +71,7 @@ Awesome [Restic](https://restic.net) related projects.
 * 🟢 [ansible-role-autorestic](https://github.com/FuzzyMistborn/ansible-role-autorestic) - An Ansible role which installs/updates restic and autorestic and creates autorestic config files.
 * 🟢 [ansible-role-restic-rest-server](https://github.com/tigattack/ansible-role-restic-rest-server) - Ansible role to deploy restic's Rest Server in a Docker container.
 * 🟢 [restic-exporter](https://github.com/ngosang/restic-exporter) - A Prometheus exporter for Restic backup metrics
-* 🟡 [restic-drill](https://github.com/iacosta3994/restic-drill) - Automated restore-drills: restores a rotating file from each repository and sha256-compares the bytes against the live file, proving backups restore correct data. Runs as a weekly systemd timer and alerts on failure.
+* 🟠 [restic-drill](https://github.com/iacosta3994/restic-drill) - Automated restore-drills: restores a rotating file from each repository and sha256-compares the bytes against the live file, proving backups restore correct data. Runs as a weekly systemd timer and alerts on failure.
 * 🟢 [restore-drill](https://github.com/kd-011/restore-drill) - Restores the latest restic snapshot into a temp dir, runs a check you chose and records pass or fail. Also handles SQLite, tar and pg_dump backups.
 
 ## Commercial
