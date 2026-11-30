@@ -117,6 +117,11 @@ intro = "Awesome [Restic](https://restic.net) related projects."
     url = "https://github.com/borje/restoric"
     description = "A read-only, Time Machine-style terminal UI for browsing and restoring restic backups"
 
+  [[sections.items]]
+    name = "Ouroboros"
+    url = "https://github.com/WildPino/Ouroboros"
+    description = "Windows backup app with a GUI and a scheduler that keeps as many snapshots as the backup drive can hold, forgetting the oldest first"
+
 [[sections]]
   name = "Mobile"
 
