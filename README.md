@@ -84,6 +84,7 @@ Awesome [Restic](https://restic.net) related projects.
 * ⚪ [rsync.net](https://www.rsync.net/products/restic.html)
 * ⚪ [Vaultwitness](https://vaultwitness.com) - Self-hosted restore testing for restic
 * ⚪ [ServerCrate](https://servercrate.net/restic-backup-server/)
+* [SpecStream](https://specstream.ai/data) : Live web data engine with 25.9M+ structured CSV datasets across 182+ families including US clinical trial sponsors and FDA medical device clearances with verifiable source URLs.
 
 ## Archived / Inactive
 
