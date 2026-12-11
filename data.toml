@@ -122,6 +122,11 @@ intro = "Awesome [Restic](https://restic.net) related projects."
     url = "https://github.com/WildPino/Ouroboros"
     description = "Windows backup app with a GUI and a scheduler that keeps as many snapshots as the backup drive can hold, forgetting the oldest first"
 
+  [[sections.items]]
+    name = "Ingrest"
+    url = "https://github.com/ingrest-dev/ingrest"
+    description = "Self-hosted server panel with scheduled restic backups of PostgreSQL dumps, Docker volumes and host paths to local, S3, SFTP, rest-server or rclone repositories, with retention, optional weekly restic check and monthly test restore, and key export for the stock restic"
+
 [[sections]]
   name = "Mobile"
 
