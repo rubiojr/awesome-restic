@@ -32,6 +32,7 @@ Awesome [Restic](https://restic.net) related projects.
 * 🟢 [Keelhaven](https://github.com/shenxianpeng/keelhaven) - A macOS menu bar app for scheduled restic backups to a local drive, S3-compatible bucket, or SFTP/NAS. Free and open source
 * 🟢 [restoric](https://github.com/borje/restoric) - A read-only, Time Machine-style terminal UI for browsing and restoring restic backups
 * 🟢 [Ouroboros](https://github.com/WildPino/Ouroboros) - Windows backup app with a GUI and a scheduler that keeps as many snapshots as the backup drive can hold, forgetting the oldest first
+* 🟢 [Ingrest](https://github.com/ingrest-dev/ingrest) - Self-hosted server panel with scheduled restic backups of PostgreSQL dumps, Docker volumes and host paths to local, S3, SFTP, rest-server or rclone repositories, with retention, optional weekly restic check and monthly test restore, and key export for the stock restic
 
 ## Mobile
 
@@ -61,8 +62,8 @@ Awesome [Restic](https://restic.net) related projects.
 
 ## Other
 
-* 🔴 [BIVAC](https://github.com/camptocamp/bivac) - Backup Interface for Volumes Attached to Containers
-* 🟢 [Stash](https://github.com/stashed/stash) - Backup your Kubernetes Stateful Applications
+* 🟢 [BIVAC](https://github.com/camptocamp/bivac) - Backup Interface for Volumes Attached to Containers
+* 🟡 [Stash](https://github.com/stashed/stash) - Backup your Kubernetes Stateful Applications
 * 🟢 [k8up](https://github.com/vshn/k8up) - Kubernetes and OpenShift Backup Operator
 * 🟢 [brudi](https://github.com/mittwald/brudi) - Easy, incremental and encrypted backup creation / restoration for different backends
 * 🟢 [volsync](https://github.com/backube/volsync) - Asynchronous data replication for Kubernetes volumes
