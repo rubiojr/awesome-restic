@@ -132,6 +132,12 @@ intro = "Awesome [Restic](https://restic.net) related projects."
     url = "https://github.com/anto294/quickrest"
     description = "Self-hosted web UI, HTTP API and CLI for backups with restic and rclone, as one static Rust binary with both built in. Guided storages, plans, schedules and retention, database dumps, restore with preview, monitoring and users with roles."
 
+  [[sections.items]]
+    name = "AppMageOS"
+    url = "https://os.appmage.online/"
+    upstream_repo = "https://github.com/appmageos/appmageos"
+    description = "Open-source Linux desktop OS whose built-in backups use restic: scheduled, encrypted backups of home folders, Boxes and Android data, with a recovery passphrase."
+
 [[sections]]
   name = "Mobile"
 
