@@ -132,6 +132,13 @@ intro = "Awesome [Restic](https://restic.net) related projects."
     url = "https://github.com/anto294/quickrest"
     description = "Self-hosted web UI, HTTP API and CLI for backups with restic and rclone, as one static Rust binary with both built in. Guided storages, plans, schedules and retention, database dumps, restore with preview, monitoring and users with roles."
 
+  [[sections.items]]
+    name = "Arklet"
+    url = "https://arklet.app/"
+    description = "Native macOS encrypted backup app powered by unmodified upstream restic, with multi-destination plans, Apple Photos cold backup, timeline restore, and offline Recovery Kit PDFs (free tier + one-time purchase)"
+    updated = "2026-12-25"
+    skip_check = true
+
 [[sections]]
   name = "Mobile"
 
