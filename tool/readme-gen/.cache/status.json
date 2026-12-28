@@ -544,19 +544,19 @@
       "status": {
         "known": true,
         "archived": false,
-        "last_activity": "2026-07-29T11:40:06.004Z",
+        "last_activity": "2026-12-21T18:19:29.23Z",
         "source": "gitlab"
       },
-      "checked_at": "2026-12-21T06:10:31.818372677Z"
+      "checked_at": "2026-12-28T06:10:49.58982623Z"
     },
     "https://gitlab.gnome.org/World/deja-dup": {
       "status": {
         "known": true,
         "archived": false,
-        "last_activity": "2026-12-19T20:33:03.163Z",
+        "last_activity": "2026-12-27T07:46:44.241Z",
         "source": "gitlab"
       },
-      "checked_at": "2026-12-21T06:10:31.818372677Z"
+      "checked_at": "2026-12-28T06:10:49.58982623Z"
     }
   }
 }
