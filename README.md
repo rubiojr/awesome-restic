@@ -34,6 +34,7 @@ Awesome [Restic](https://restic.net) related projects.
 * 🟢 [Ouroboros](https://github.com/WildPino/Ouroboros) - Windows backup app with a GUI and a scheduler that keeps as many snapshots as the backup drive can hold, forgetting the oldest first
 * 🟢 [Ingrest](https://github.com/ingrest-dev/ingrest) - Self-hosted server panel with scheduled restic backups of PostgreSQL dumps, Docker volumes and host paths to local, S3, SFTP, rest-server or rclone repositories, with retention, optional weekly restic check and monthly test restore, and key export for the stock restic
 * 🟢 [QuickRest](https://github.com/anto294/quickrest) - Self-hosted web UI, HTTP API and CLI for backups with restic and rclone, as one static Rust binary with both built in. Guided storages, plans, schedules and retention, database dumps, restore with preview, monitoring and users with roles.
+* 🟢 [Arklet](https://arklet.app/) - Native macOS encrypted backup app powered by unmodified upstream restic, with multi-destination plans, Apple Photos cold backup, timeline restore, and offline Recovery Kit PDFs (free tier + one-time purchase)
 
 ## Mobile
 
